@@ -724,11 +724,10 @@ $("orderForm").addEventListener("submit", async e => {
       SUPABASE_URL + "/functions/v1/create-order",
       {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "apikey": SUPABASE_ANON_LEGACY_KEY,
-          "Authorization": "Bearer " + SUPABASE_ANON_LEGACY_KEY
-        },
+       headers: {
+  "Content-Type": "application/json",
+  "apikey": SUPABASE_KEY
+},
         body: JSON.stringify({
           name,
           phone,
